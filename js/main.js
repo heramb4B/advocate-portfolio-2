@@ -159,7 +159,8 @@ function renderFooter() {
         </div>
 
         <div class="footer-bottom">
-          <p>© ${new Date().getFullYear()} Adv. Shital S. Deshmukh. All Rights Reserved.</p>
+          <p>© ${new Date().getFullYear()} <b> Adv. Shital S. Deshmukh. </b> Developed and Maintained by
+              Heramb Kondhare. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
